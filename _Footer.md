@@ -1,3 +1,2 @@
-<a href="google.com">
-<img src="https://www.leibniz-fli.de/fileadmin/website/page/css/images/logo-en.png">
-</a>
+---
+**© 2024 Govind Prakash** | **[GitHub](https://github.com/username/repository)** | **[Privacy Policy](Privacy-Policy)**
